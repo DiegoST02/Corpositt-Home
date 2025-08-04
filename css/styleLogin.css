@@ -1,0 +1,30 @@
+.banner {
+    background: url('../img/banner-login.jpg') no-repeat center center/cover;
+    position: relative;
+    z-index: 1;
+}
+
+.banner::before { /* Agrega la capa de transparencia al fondo*/
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0; /* Posiciona desde el inicio, es decir, esquina superior izquierda*/
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: -1;
+}
+
+.login-container {
+    backdrop-filter: blur(10px);
+}
+
+.login-container button {
+    background: linear-gradient(135deg, #1D3557, #457B9D);
+    border: solid white 1.5px;
+}
+
+.welcome {
+    background: linear-gradient(135deg, rgba(29, 53, 87, 0.8), rgba(69, 123, 157, 0.8));
+    color: white;
+}

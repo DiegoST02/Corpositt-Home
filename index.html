@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Página oficial de Corpositt">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+    <title>Corpositt</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+
+        <!-- Botón del menú hamburguesa -->
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+    <label for="menu-toggle" class="menu-btn">
+        <div></div>
+        <div></div>
+        <div></div>
+    </label>
+
+    <!-- Menú lateral -->
+    <div class="sidebar">
+        <a href="#inicio"><i class="fa-solid fa-house"></i> Inicio</a>
+        <a href="#historia"><i class="fa-solid fa-building"></i> Nosotros</a>
+        <a href="#servicios"><i class="fa-solid fa-truck-pickup"></i> Servicios</a>
+        <a href="#reseñas"><i class="fa-solid fa-comments"></i> Reseñas</a>
+        <a href="#contacto"><i class="fa-solid fa-envelope"></i> Contacto</a>
+    </div>
+
+    <!-- Menú principal -->
+     <nav class="navbar">
+        <img src="img/corpositt_logo.png" alt="Logo de la empresa Corpositt" class="logo">
+        <ul class="nav-links">
+            <li><a href="#inicio"><i class="fa-solid fa-house"></i> Inicio</a></li>
+            <li><a href="#historia"><i class="fa-solid fa-building"></i> Nosotros</a></li>
+            <li><a href="#servicios"><i class="fa-solid fa-truck-pickup"></i> Servicios</a></li>
+            <li><a href="#reseñas"><i class="fa-solid fa-comments"></i> Reseñas</a></li>
+            <li><a href="#contacto"><i class="fa-solid fa-envelope"></i> Contacto</a></li>
+            <li><a href="login.html"><i class="fa-solid fa-right-to-bracket"></i> Inicia sesión</a></li>
+        </ul>
+     </nav>
+
+     <!-- Banner -->
+    <section id="inicio" class="banner">
+        <div class="descripcion">
+            <h1>CORPOSITT</h1>
+            <p>Nos especializamos en la custodia de envíos por carretera, brindando seguridad a nuestros clientes.</p>
+        </div>
+    </section>
+
+    <!-- Historia breve -->
+    <section id="historia" class="history">
+        <div class="overlay">
+            <div class="textHistory">
+                <h2>Historia</h2>
+                <p>En CORPOSITT somos una <i>empresa 100% mexicana</i>, con más de 8 años de experiencia 
+                    dedicada a la seguridad en transportes terrestres, comprometidos con la seguridad
+                    y custodia vía terrestre. Brindando a nuestros clientes atención personalizada
+                    de acorde a sus necesidades.
+                </p>
+            </div>
+                <img src="img/history.jpg" alt="Foto para introducir historia de CORPOSITT" class="imgHistory">
+        </div>
+    </section>
+
+    <!-- Sobre nosotros -->
+    <section class="about">
+        <h2>Nuestra cultura</h2>
+        <div class="cultura-container">
+            <div class="cultura">
+                <img src="img/mision.jpg" alt="Mision de Corpositt">
+                <h3>Misión</h3>
+                <p>Brindar seguridad durante el traslado de activos vía terrestre.
+                    A nivel nacional a través de acompañamiento, con elementos de custodia profesionales
+                    y capacitados, en disuasión y prevención del delito.
+                </p>
+            </div>
+            <div class="cultura">
+                <img src="img/vision.jpg" alt="Visión de Corpositt">
+                <h3>Visión</h3>
+                <p>Ser una empresa reconocida como la mejor opción en seguridad privada.
+                    Incrementando las condiciones de seguridad en traslados terrestres a nivel nacional.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Beneficios -->
+    <section id="servicios" class="benefits">
+        <div class="overlay">
+            <img src="img/beneficios.jpg" alt="Foto para beneficios de Corpositt" class="imgBenefits">
+            <div class="textBenefits">
+                <h2>Beneficios para nuestros clientes</h2>
+                <ul>
+                    <li>Evitar robos y pérdidas de activos.</li>
+                    <li>Lograr un traslado más seguro.</li>
+                    <li>Mantener una estabilidad empresarial de nuestros clientes.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Servicios -->
+    <section id="servicios" class="services">
+        <h2>Servicios</h2>
+        <p style="color: white;">Nuestra operación se basa en la asignación de escoltas a rutas específicas, utilizando vehículos y choferes registrados en su sistema. </p>
+        <div class="servicios-info">
+            <div class="servicio-card">
+                <h3> <i class="fa-solid fa-car"></i> Custodia convencional</h3>
+                <p>Escoltas no armados en vehículos de apoyo, enfocados en vigilancia y prevención.</p>
+            </div>
+            <div class="servicio-card">
+                <h3><i class="fa-solid fa-gun"></i> Custodia armada</h3>
+                <p>Escoltas con armas autorizadas para proteger mercancía en rutas de mayor riesgo.</p>
+            </div>
+            <div class="servicio-card">
+                <h3><i class="fa-solid fa-shield-halved"></i> Custodia con transporte blindado</h3>
+                <p>Traslado en vehículos blindados con escoltas armados, ideal para activos de alto valor.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de reseñas -->
+    <section id="reseñas" class="review">
+        <h2>Reseñas de nuestros clientes</h2>
+        <div class="review-container">
+            <div class="client-review">
+                <div class="client-info">
+                    <img src="img/daniela-review.jpg" alt="Reseña de Daniela">
+                    <h3>Daniela Ortega</h3>
+                </div>
+                <div class="client-opinion">
+                    <p>★★★★★</p>
+                    <p>"Excelente servicio, los escoltas fueron puntuales y profesionales durante todo el trayecto"</p>
+                </div>
+            </div>
+
+            <div class="client-review">
+                <div class="client-info">
+                    <img src="img/luis-review.jpg" alt="Reseña de Luis">
+                    <h3>Luis Ramírez</h3>
+                </div>
+                <div class="client-opinion">
+                    <p>★★★★☆</p>
+                    <p>"Muy buena atención. Solo me gustaría que el seguimiento fuera un poco más detallado"</p>
+                </div>
+            </div>
+
+            <div class="client-review">
+                <div class="client-info">
+                    <img src="img/andrea-review.jpg" alt="Reseña de Andrea">
+                    <h3>Andrea Suárez</h3>
+                </div>
+                <div class="client-opinion">
+                    <p>★★★☆☆</p>
+                    <p>"El servicio cumplió, pero hubo demoras en la llegada del vehículo de escolta. Aun así, el personal fue amable y resolvieron rápido"</p>
+                </div>
+            </div>
+
+            <div class="client-review">
+                <div class="client-info">
+                    <img src="img/marcos-review.jpg" alt="Reseña de Marcos">
+                    <h3>Marcos Villanueva</h3>
+                </div>
+                <div class="client-opinion">
+                    <p>★★★★★</p>
+                    <p>"La custodia armada fue clave para proteger nuestra carga. Totalmente recomendados"</p>
+                </div>
+            </div>
+
+            <div class="client-review">
+                <div class="client-info">
+                    <img src="img/laura-review.jpg" alt="Reseña de Laura">
+                    <h3>Laura Téllez</h3>
+                </div>
+                <div class="client-opinion">
+                    <p>★★★★☆</p>
+                    <p>"Buen servicio y escoltas atentos. Hubo un pequeño retraso inicial, pero el traslado fue seguro y sin inconvenientes"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de contacto -->
+    <div class="contact-container">
+        <div class="info-container">
+            <h3>Llámanos</h3>
+            <p>55 3794 1234</p>
+            <h3>Ubicación</h3>
+            <p>Nezahualpilli #501, Ciudad de México, México</p>
+            <h3>Envianos un Correo</h3>
+            <p>ventas@corpositt.com</p>
+        </div>
+
+        <div id= "contacto" class="form-container">
+            <h2>Contáctanos</h2>
+            <form>
+                <div class="form-group">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Correo Electrónico:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" rows="2" required></textarea>
+                </div>
+                <button type="submit">Enviar</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Pie de página -->
+    <footer id="piePagina" class="piePagina">
+        <p>&copy; 2025 Corpositt. Todos los derechos reservados.</p>
+    </footer>
+    
+    <!-- Script del carrusel de reseñas -->
+    <script>
+        const carrusel = document.querySelector(".review-container");
+        let desplazamiento = 0;
+      
+        function moverCarrusel() {
+          desplazamiento += 340; 
+          if (desplazamiento >= carrusel.scrollWidth - carrusel.clientWidth) {
+            desplazamiento = 0;
+          }
+          carrusel.scrollTo({ left: desplazamiento, behavior: "smooth" });
+        }
+      
+        setInterval(moverCarrusel, 3000);
+      </script>
+
+
+</body>
+</html>

@@ -1,0 +1,665 @@
+/* Estilos generales */
+body {
+    margin: 0;
+    font-family: poppins, sans-serif;
+    background-color: #000000;
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Barra de navegación */
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    background-color: #bfc3bd;
+    padding: 10px;
+}
+
+.navbar .logo {
+    width: 140px;
+    height: 50px;
+    margin: 0 10px;
+}
+
+.nav-links {
+    list-style: none; /* Quita estilo de lista*/
+    display: flex;
+    gap: 25px; /* Separación entre cada elemento de la lista*/
+    align-items: center;
+}
+
+.nav-links li a {
+    color: black;
+    text-decoration: none; /* Quita subrayado a los vínculos de la lista */
+    font-size: 15px;
+    transition: color 0.3s; /* Agrega una transición de color al elemento de la lista*/
+}
+
+.nav-links li a:hover {
+    color: #1D3557; /* Cuando se pase el mouse por el elemento, hará la transición de color*/
+}
+
+/* Sección del Banner*/
+.banner {
+    height: 88vh; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    background: url('../img/fondo.jpg') no-repeat center center/cover; /* Agrega la imagen como fondo*/
+    background-attachment: fixed; /* Parallax, controla que aunque haya scroll el fondo sea estático */ 
+    position: relative;
+    z-index: -1; /* Controla la superposición, mantiene el fondo detras de los elementos*/
+}
+
+.banner::before { /* Agrega la capa de transparencia al fondo*/
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0; /* Posiciona desde el inicio, es decir, esquina superior izquierda*/
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+}
+
+.banner .descripcion { 
+    position: relative;
+    z-index: 1;
+    animation: up 1.5s ease-out; /* up actua como un identificador de la animación*/
+}
+
+.banner h1 {
+    font-size: 48px;
+    text-transform: uppercase; /* Convierte el texto en mayúsculas*/
+    letter-spacing: 2px; /* Agrega espacio entre cada letra del texto*/
+}
+
+/* keyframes define una animación personalizada  */
+@keyframes up {
+    0% {
+        transform: translateY(40px);
+        opacity: 0; /* Cuando está en 0%, baja en 40px el texto con opacidad de 0 para que no se note.*/
+    }               /* 0% indica el inicio de la animación, es decir, que comience 40px abajo sin importar su posición inicial*/
+    100% {
+        transform: translateY(0);
+        opacity: 1; /* Al acabar la animación (100%), que suba a su posición original. */
+    }
+}
+
+.banner p {
+    font-size: 24px;
+    font-weight: 300;
+}
+
+/* Sección de Historia */
+
+.history {
+    background: #bfc3bd;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    padding: 20px;
+}
+
+.history .overlay {
+    padding: 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 80%;
+    max-width: 1200px;
+    gap: 50px;
+}
+
+.history h2 {
+    flex: 1;
+    text-transform: uppercase;
+    font-size: 30px;
+    letter-spacing: 1px;
+    color: #1D3557;
+    border-bottom: 2px solid #1D3557;
+    margin-bottom: 20px
+}
+
+.history p {
+    font-size: 18px;
+    font-weight: 300;
+    text-align: left;
+    color: black;
+}
+
+.history .imgHistory{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    max-width: 400px;
+    border-radius: 10px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.8);
+    transition: transform 0.3s ease;
+}
+
+.history .imgHistory:hover {
+    transform: scale(1.05);
+}
+
+/* Sección de Nosotros*/
+.about {
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 40px 20px;
+    background: url('../img/cultura.jpg') no-repeat center center/cover;
+    position: relative;
+    background-attachment: fixed;
+    z-index: 1;
+}
+
+.about::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0; /* Posiciona desde el inicio, es decir, esquina superior izquierda*/
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+}
+
+.about h2 {
+    position: relative;
+    text-transform: uppercase;
+    font-size: 30px;
+    letter-spacing: 1px;
+    border-bottom: 2px solid #1D3557;
+    margin-bottom: 20px;
+    color: #1D3557;
+}
+
+.cultura-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    position: relative;
+    z-index: 1;
+}
+
+.cultura {
+    background: #bfc3bd;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    margin: 20px;
+    width: 400px;
+    height: 350px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.cultura:hover {
+    transform: scale(1.05);
+}
+
+.cultura img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover; 
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.cultura h3 {
+    color: #1D3557;
+    font-size: 1.4em;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.cultura p {
+    text-align: justify;
+    color: black;
+}
+
+/* Sección de beneficios*/
+
+.benefits {
+    background: #bfc3bd;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    padding: 20px;
+}
+
+.benefits .overlay {
+    padding: 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 80%;
+    max-width: 1200px;
+    gap: 50px;
+}
+
+.benefits .imgBenefits {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    max-width: 400px;
+    border-radius: 10px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.8);
+    transition: transform 0.3s ease;
+}
+
+.benefits .imgBenefits:hover {
+    transform: scale(1.05);
+}
+
+.benefits h2 {
+    flex: 1;
+    text-transform: uppercase;
+    font-size: 30px;
+    letter-spacing: 1px;
+    color: #1D3557;
+    border-bottom: 2px solid #1D3557;
+    margin-bottom: 20px;
+}
+
+.benefits li {
+    font-size: 18px;
+    font-weight: 300;
+    text-align: left;
+    color: black;
+}
+
+
+/* Sección de servicios */
+.services {
+    padding: 30px 10px;
+    text-align: center;
+    flex-direction: column;
+    background: url('../img/servicios.jpg') no-repeat center center/cover;
+    position: relative;
+    background-attachment: fixed;
+    z-index: 1;
+    display:flex;
+    align-items: center;
+}
+
+.services::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+}
+
+.services h2 {
+    position: relative;
+    z-index: 1;
+    text-transform: uppercase;
+    font-size: 30px;
+    letter-spacing: 1px;
+    color: #1D3557;
+    border-bottom: 2px solid #1D3557;
+    margin-bottom: 20px;
+}
+
+.services p {
+    font-size: 18px;
+    margin-top: 5px;
+    max-width: 800px;
+    position: relative;
+    z-index: 1;
+    color: black;
+}
+
+.servicios-info {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+    position: relative;
+    z-index: 1;
+    gap: 50px;
+}
+
+.servicio-card {
+    background: rgba(191, 195, 189, 0.8);
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease;
+}
+
+.servicio-card:hover {
+    transform: scale(1.05);
+}
+
+.servicios-info h3 {
+    letter-spacing: 1px;
+    color: #1D3557;
+    text-transform: uppercase;
+}
+
+/* Sección de reseñas */
+.review {
+    background: #bfc3bd;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+    padding: 20px;
+}
+
+.review h2 {
+    text-transform: uppercase;
+    font-size: 30px;
+    letter-spacing: 1px;
+    color: #1D3557;
+    border-bottom: 2px solid #1D3557;
+    margin-bottom: 20px
+}
+
+.review-container {
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    flex-wrap: nowrap; /* Hace que los elementos esten en una linea horizontal*/
+    max-width: 100%; /* Establece un ancho maximo respecto a su contenedor padre*/
+    overflow: hidden; /* Oculta lo que sobresalga de los límites del contenedor*/  
+}
+
+.review .client-review img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover; 
+    border-radius: 50%;
+}
+
+.client-review {
+    display: flex;
+    background: linear-gradient(135deg, #1D3557, #457B9D);
+    flex-direction: column;
+    justify-content: center;
+    width: 400px;
+    gap: 5px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    transition: transform 0.3s ease;
+    min-width: 400px;
+}
+
+.client-review:hover {
+    transform: scale(1.05);
+}
+
+.client-info {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 10px;
+    border-bottom: 2px solid white;
+    margin-bottom: 10px
+}
+
+.client-opinion {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.client-opinion p {
+    text-align: justify;
+}
+
+/* Seccion del formulario */
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url('../img/contact.jpg') no-repeat center center/cover;
+    position: relative;
+    background-attachment: fixed;
+    z-index: 1;
+}
+
+.contact-container::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+}
+
+.info-container {
+    width: 50%;
+    position: relative;
+    z-index: 0;
+}
+
+.info-container p {
+    font-size: 18px;
+    font-weight: 300;
+    margin: 0 0 40px;
+}
+
+.info-container h3 {
+    text-transform: uppercase;
+    font-size: 24px;
+    color: #1D3557;
+}
+
+.form-container {
+    flex: 1;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    position: relative;
+    z-index: 0;
+}
+
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #1D3557
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+    color: #1D3557;
+}
+
+.form-group input, 
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    transition: 0.3s ease-in-out;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #1D3557;
+    outline: none;
+    box-shadow: 0 0 5p rgba(0, 123, 255, 0.5);
+}
+
+.form-container button {
+    width: 100%;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.form-container button:hover {
+    background: linear-gradient(135deg, #1D3557, #457B9D);
+}
+
+/* Sección del Footer*/
+.piePagina {
+    background: linear-gradient(135deg, #1D3557, #457B9D);
+    padding: 20px;
+    color: white;
+    font-size: 16px;
+}
+
+/* Estilos del menú hamburguesa */
+
+.menu-toggle {
+    display: none;
+}
+
+.menu-btn {
+    display: none;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    cursor: pointer;
+    z-index: 1100;
+}
+
+.menu-btn div {
+    width: 30px;
+    height: 4px;
+    background-color: white;
+    margin: 6px 0;
+    transition: all 0.3s;
+}
+
+/* Estilos del menu lateral */
+.sidebar {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 250px;
+    height: 100%;
+    background-color: #bfc3bd;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 60px;
+    transition: right 0.4s ease-in-out;
+    z-index: 1050; /* Más alto que .banner*/
+}
+
+/* Estilos de los enlaces del menú*/
+.sidebar a {
+    color: black;
+    text-decoration: none;
+    font-size: 20px;
+    padding: 15px;
+    display: block;
+    width: 100%;
+    text-align: center;
+    transition: background 0.3s;
+}
+
+.sidebar a:hover {
+    background-color: #69443c;
+}
+
+/* Mostrar el menú cuando el checkbox está marcado */
+#menu-toggle:checked ~ .sidebar {
+    right: 0;
+}
+
+/* Animación del icono de hamburguesa */
+#menu-toggle:checked ~ .menu-btn div:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+}
+#menu-toggle:checked ~ .menu-btn div:nth-child(2) {
+    opacity: 0;
+}
+#menu-toggle:checked ~ .menu-btn div:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5px);
+}
+
+/* Asegurar que el banner esté por debajo del menú */
+.banner {
+    position: relative;
+    z-index: 1000; /* Menor que .sidebar para que el menú lo cubra */
+}
+
+/* Media Querys */
+@media screen and (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .history .overlay,
+    .benefits .overlay {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 30px;
+    }
+  
+    .history h2,
+    .benefits h2 {
+      text-align: center;
+      font-size: 24px;
+    }
+  
+    .history p,
+    .benefits li {
+      text-align: center;
+      font-size: 16px;
+      line-height: 1.5;
+    }
+  
+    .imgHistory,
+    .imgBenefits {
+      width: 90%;
+      max-width: 300px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
